@@ -1,0 +1,18 @@
+
+# symbols to use
+runtime:
+  stock.symbols: "AAPL,MSFT,GOOG,AMZN,TSLA"
+kafka:
+  topic.read: "stockvalues"
+  topic.write: "processed_stockvalues"
+operation:
+  channel.provider: "rabbitmq"
+rabbitMQ:
+  host: "127.0.0.1"
+  port: 5672
+  queues:
+    inbound: "stock_values"
+    outbound: "processed_stock_values"
+
+
+
